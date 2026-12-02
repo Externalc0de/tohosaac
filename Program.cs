@@ -13,6 +13,7 @@ public class Program
 
         Raylib.SetConfigFlags(ConfigFlags.VSyncHint | ConfigFlags.ResizableWindow);
         Raylib.InitWindow(1280, 720, "tboisaac");
+        Raylib.SetWindowMinSize(426, 240);
 
         RenderTexture2D canvas = Raylib.LoadRenderTexture(canvasWidth, canvasHeight);
         
@@ -30,7 +31,6 @@ public class Program
             Raylib.ClearBackground(Color.SkyBlue);
 
             Raylib.DrawRectangleV(new Vector2((canvasWidth / 2) - 100, (canvasHeight / 2) - 100), new Vector2(200, 200), Color.Red);
-
             Raylib.DrawRectangleV(new Vector2(player.posX, player.posY), player.currentSize * player.sizeMult, Raylib.Fade(Color.Blue, 0.5f));
 
             Raylib.EndTextureMode();
