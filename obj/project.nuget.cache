@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "GnbAwZfrVTU=",
+  "success": true,
+  "projectFilePath": "/Users/kynanburnscampbell/Documents/tohosaac/tboisaac.csproj",
+  "expectedPackageFiles": [
+    "/Users/kynanburnscampbell/.nuget/packages/raylib-cs/8.1.0/raylib-cs.8.1.0.nupkg.sha512"
+  ],
+  "logs": []
+}
