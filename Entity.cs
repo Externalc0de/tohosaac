@@ -26,19 +26,24 @@ public class Entity()
     public float damageMult = 1;
     public float sizeMult = 1;
 
-    public virtual Texture2D createSprite()
-    { 
-        return Raylib.LoadTexture("resources/textures/okuuravenwings.png");
-    }
-
-    public virtual Rectangle createHitbox()
+    public virtual (Rectangle, Rectangle) setupPlayer()
     {
         Rectangle playerHitbox = new Rectangle();
         playerHitbox.Position = new Vector2(posX, posY);
         playerHitbox.Size = currentSize;
 
+        Texture2D sprite = Raylib.LoadTexture("resources/textures/okuuravenwings.png");
 
+        Rectangle source = new Rectangle();
+        source.Position = Vector2.Zero;
+        source.Size = new Vector2((float)sprite.Width, (float)sprite.Height);
 
-        return playerHitbox;
+        Rectangle dest = new Rectangle();
+        dest.Position = playerHitbox.Position;
+        dest.Size = playerHitbox.Size;
+
+        Vector2 origin = Vector2.Zero;
+
+        return (playerHitbox, dest);
     }
 }

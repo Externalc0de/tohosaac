@@ -11,8 +11,12 @@ public class Player : Entity
 
     public string[] powerups = {};
 
-    public override Texture2D createSprite()
-    { 
-        return Raylib.LoadTexture("resources/textures/okuuravenwings.png");
+    public override (Rectangle, Rectangle) setupPlayer()
+    {
+        Rectangle playerHitbox = new Rectangle();
+        playerHitbox.Position = new Vector2(posX, posY);
+        playerHitbox.Size = currentSize;
+
+        return (playerHitbox, playerHitbox);
     }
 }
